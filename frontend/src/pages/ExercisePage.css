@@ -1,0 +1,129 @@
+.exercise-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px 20px 50px;
+  background: linear-gradient(180deg, #000000 0%, #050505 100%);
+  position: relative;
+}
+
+.exercise-header {
+  text-align: center;
+  margin-bottom: 30px;
+  margin-top: 30px;
+}
+
+.exercise-header h1 {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.exercise-header .muscle-description {
+  font-size: 13px;
+  color: var(--text-secondary);
+  font-weight: 400;
+}
+
+.video-container {
+  width: 100%;
+  max-width: 320px;
+  margin-bottom: 30px;
+}
+
+.video-wrapper {
+  position: relative;
+  width: 100%;
+  padding-bottom: 177.78%; /* 9:16 aspect ratio for vertical video */
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.exercise-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #0a0a0a;
+}
+
+.exercise-video::-webkit-media-controls-panel {
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+}
+
+.video-placeholder {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: var(--text-muted);
+}
+
+.video-placeholder svg {
+  opacity: 0.4;
+}
+
+.video-placeholder p {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.video-placeholder span {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-family: monospace;
+}
+
+.muscle-info-section {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+  max-width: 700px;
+  margin-bottom: 30px;
+}
+
+.info-card {
+  flex: 1;
+  padding: 18px 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+}
+
+.info-card h3 {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--accent-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 10px;
+}
+
+.info-card p {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+@media (max-width: 640px) {
+  .muscle-info-section {
+    flex-direction: column;
+  }
+  
+  .video-container {
+    max-width: 280px;
+  }
+}

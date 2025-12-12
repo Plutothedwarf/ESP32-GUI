@@ -1,0 +1,220 @@
+.anatomy-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px 20px;
+  background: linear-gradient(180deg, #000000 0%, #050505 100%);
+}
+
+.anatomy-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 100%;
+  max-width: 900px;
+  margin-bottom: 20px;
+}
+
+.header-content {
+  text-align: center;
+  flex: 1;
+}
+
+.anatomy-header h1 {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+
+.header-content .team-name {
+  font-size: 13px;
+  color: var(--accent-secondary);
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  margin-bottom: 12px;
+}
+
+.anatomy-header .subtitle {
+  font-size: 13px;
+  color: var(--text-secondary);
+  font-weight: 400;
+}
+
+.anatomy-main {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 30px;
+  width: 100%;
+  max-width: 900px;
+}
+
+.side-tooltip-area {
+  width: 180px;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.side-tooltip-area.left {
+  justify-content: flex-end;
+}
+
+.anatomy-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 380px;
+  flex-shrink: 0;
+}
+
+.back-anatomy {
+  width: 100%;
+  height: auto;
+  max-height: 420px;
+}
+
+.muscle-region {
+  stroke-width: 1.5;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.muscle-region:hover,
+.muscle-region.hovered {
+  stroke-width: 2;
+  filter: url(#glow);
+}
+
+.muscle-tooltip {
+  position: relative;
+  background: rgba(17, 17, 17, 0.95);
+  border: 1px solid var(--border-color);
+  border-left-width: 3px;
+  border-radius: 8px;
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  backdrop-filter: blur(8px);
+  animation: fadeIn 0.2s ease;
+}
+
+.tooltip-indicator {
+  position: absolute;
+  right: -8px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 16px;
+  height: 2px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateX(-10px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.tooltip-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.tooltip-desc {
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+.muscle-legend {
+  width: 180px;
+  padding: 20px;
+  background: rgba(17, 17, 17, 0.7);
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.muscle-legend h3 {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  padding: 8px 10px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.legend-item:hover,
+.legend-item.active {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  flex-shrink: 0;
+  transition: all 0.2s ease;
+}
+
+.legend-item:hover .legend-dot,
+.legend-item.active .legend-dot {
+  transform: scale(1.2);
+  box-shadow: 0 0 8px currentColor;
+}
+
+.legend-text {
+  font-size: 12px;
+  color: var(--text-secondary);
+  font-weight: 400;
+  transition: color 0.2s ease;
+}
+
+.legend-item:hover .legend-text,
+.legend-item.active .legend-text {
+  color: var(--text-primary);
+}
+
+@media (max-width: 768px) {
+  .anatomy-main {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .side-tooltip-area {
+    display: none;
+  }
+  
+  .muscle-legend {
+    width: 100%;
+    max-width: 340px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .muscle-legend h3 {
+    width: 100%;
+    text-align: center;
+    border-bottom: none;
+    margin-bottom: 4px;
+  }
+}

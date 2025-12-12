@@ -1,0 +1,139 @@
+.choice-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  background: linear-gradient(180deg, #000000 0%, #050505 100%);
+  position: relative;
+}
+
+.back-button {
+  position: absolute;
+  top: 30px;
+  left: 30px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  background: transparent;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 400;
+  transition: all 0.2s ease;
+}
+
+.back-button:hover {
+  background: var(--bg-card);
+  color: var(--text-primary);
+  border-color: var(--text-muted);
+}
+
+.choice-header {
+  text-align: center;
+  margin-bottom: 50px;
+  margin-top: 40px;
+}
+
+.choice-header h1 {
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.muscle-description {
+  font-size: 14px;
+  color: var(--text-secondary);
+  font-weight: 400;
+}
+
+.choice-container {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+  max-width: 600px;
+}
+
+.choice-card {
+  width: 250px;
+  padding: 30px 24px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.choice-card:hover {
+  background: rgba(17, 17, 17, 0.8);
+  border-color: var(--accent-primary);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(59, 130, 246, 0.1);
+}
+
+.choice-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  background: var(--accent-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 18px;
+  color: var(--accent-primary);
+  transition: all 0.3s ease;
+}
+
+.choice-card:hover .choice-icon {
+  background: var(--accent-hover);
+  transform: scale(1.05);
+}
+
+.choice-card h2 {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+}
+
+.choice-card p {
+  font-size: 12px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+/* Measurement Card - Blue/Cyan theme */
+.choice-card.measurement:hover {
+  border-color: #4A90D9;
+  box-shadow: 0 12px 40px rgba(74, 144, 217, 0.2);
+}
+
+.choice-icon.measurement {
+  background: rgba(74, 144, 217, 0.15);
+  color: #4A90D9;
+}
+
+.choice-card.measurement:hover .choice-icon {
+  background: rgba(74, 144, 217, 0.25);
+}
+
+/* Exercise Card - Green/Emerald theme */
+.choice-card.exercise:hover {
+  border-color: #22c55e;
+  box-shadow: 0 12px 40px rgba(34, 197, 94, 0.2);
+}
+
+.choice-icon.exercise {
+  background: rgba(34, 197, 94, 0.15);
+  color: #22c55e;
+}
+
+.choice-card.exercise:hover .choice-icon {
+  background: rgba(34, 197, 94, 0.25);
+}
